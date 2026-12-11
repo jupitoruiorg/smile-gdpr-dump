@@ -24,12 +24,12 @@
         "druidfi/mysqldump-php": "^3.0",
         "fakerphp/faker": "^1.17",
         "justinrainbow/json-schema": "^5.3",
-        "symfony/config": "^7.3",
-        "symfony/console": "^7.3",
-        "symfony/dependency-injection": "^7.3",
-        "symfony/event-dispatcher": "^7.3",
-        "symfony/finder": "^7.3",
-        "symfony/yaml": "^7.3",
+        "symfony/config": "^7.3|^8.0",
+        "symfony/console": "^7.3|^8.0",
+        "symfony/dependency-injection": "^7.3|^8.0",
+        "symfony/event-dispatcher": "^7.3|^8.0",
+        "symfony/finder": "^7.3|^8.0",
+        "symfony/yaml": "^7.3|^8.0",
         "theseer/tokenizer": "^1.2 || ^2.0"
     },
     "require-dev": {
